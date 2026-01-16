@@ -22,7 +22,7 @@ Key reasons why brokerage services are essential include:
 * **Negotiation Expertise:** Professional handling of pricing and deal terms
 * **Risk Management:** Due diligence and compliance support reduce legal and financial risks
 
-Many buyers and investors prefer structured advisory platforms like [real estate Brokerage](https://www.theaddressco.in/) to ensure transparency, professionalism, and data-backed decision-making.
+Many buyers and investors prefer structured advisory platforms like [real estate brokerage](https://www.theaddressco.in/) to ensure transparency, professionalism, and data-backed decision-making.
 
 
 ### Key Services Offered Through Real Estate Brokerage
@@ -70,7 +70,7 @@ Selecting the right brokerage firm can significantly influence the success of a 
 3. **Client-Centric Approach:** Focus on long-term value rather than quick deals
 4. **Comprehensive Services:** Ability to handle residential, commercial, and investment needs
 
-A professional firm such as [real estate Brokerage](https://www.theaddressco.in/) reflects how structured advisory, ethical practices, and market intelligence can create meaningful value for clients.
+A professional firm such as [real estate brokerage](https://www.theaddressco.in/) reflects how structured advisory, ethical practices, and market intelligence can create meaningful value for clients.
 
 
 ### The Evolving Future of Real Estate Brokerage
